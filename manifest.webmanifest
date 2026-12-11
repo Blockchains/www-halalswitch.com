@@ -1,0 +1,19 @@
+{
+  "name": "HalalSwitch",
+  "short_name": "HalalSwitch",
+  "description": "Switch to halal home finance with confidence. Compare verified Sharia-compliant home-finance providers.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F1E7",
+  "theme_color": "#0b42c3",
+  "icons": [
+    {
+      "src": "/__grok/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
